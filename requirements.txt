@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic[email]
+requests
+sqlalchemy
+pymysql
+cryptography
+pwdlib[argon2]
+python-jose
+python-multipart
+pydantic-settings
+alembic

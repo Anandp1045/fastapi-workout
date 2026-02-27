@@ -1,0 +1,39 @@
+services:
+  db:
+    image: mysql:latest
+    restart: always
+    env_file:
+      - ./.env
+    environment:
+      - MYSQL_DATABASE=${MYSQL_DATABASE}
+      - MYSQL_USER=${MYSQL_USER}
+      - MYSQL_PASSWORD=${MYSQL_PASSWORD}
+      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD}
+    ports:
+      - "8045:3306"
+    volumes:
+      - my-fastapi:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-panand"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+  
+  api:
+    depends_on:
+      db:
+        condition: service_healthy
+        restart: true
+    image: fastapi
+    container_name: fastapicont
+    env_file:
+      - .env
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--reload" ]
+    ports:
+      - "8000:8000"
+    volumes:
+      - ".:/usr/src/app"
+  
+volumes:
+  my-fastapi:

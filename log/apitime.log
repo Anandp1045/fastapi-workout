@@ -1,0 +1,69 @@
+
+2026-02-03 13:04:56,995 | INFO | SELECT DATABASE()
+2026-02-03 13:04:56,996 | INFO | [raw sql] {}
+2026-02-03 13:04:57,007 | INFO | SELECT @@sql_mode
+2026-02-03 13:04:57,009 | INFO | [raw sql] {}
+2026-02-03 13:04:57,015 | INFO | SELECT @@lower_case_table_names
+2026-02-03 13:04:57,017 | INFO | [raw sql] {}
+2026-02-03 13:04:57,028 | INFO | BEGIN (implicit)
+2026-02-03 13:04:57,030 | INFO | DESCRIBE `anand`.`users`
+2026-02-03 13:04:57,031 | INFO | [raw sql] {}
+2026-02-03 13:04:57,049 | INFO | DESCRIBE `anand`.`tasks`
+2026-02-03 13:04:57,052 | INFO | [raw sql] {}
+2026-02-03 13:04:57,061 | INFO | COMMIT
+2026-02-03 13:13:34,814 | INFO | GET /tasks/ completed_in=0.024s status_code=401
+2026-02-03 13:14:48,966 | INFO | GET /tasks/ completed_in=0.019s status_code=401
+2026-02-03 13:15:06,446 | INFO | POST /auth/login completed_in=0.367s status_code=401
+2026-02-03 13:15:11,469 | INFO | POST /auth/login completed_in=0.327s status_code=200
+2026-02-03 13:15:21,684 | INFO | GET /tasks/ completed_in=0.071s status_code=200
+2026-02-05 06:55:34,585 | INFO | GET / completed_in=0.014s status_code=200
+2026-02-05 06:55:34,669 | INFO | GET /favicon.ico completed_in=0.001s status_code=404
+2026-02-05 06:57:19,865 | INFO | GET /docs completed_in=0.003s status_code=200
+2026-02-05 06:57:20,191 | INFO | GET /openapi.json completed_in=0.070s status_code=200
+2026-02-05 06:59:20,954 | INFO | POST /auth/login completed_in=0.241s status_code=200
+2026-02-05 06:59:28,217 | INFO | GET /tasks/ completed_in=0.050s status_code=200
+2026-02-05 07:02:00,796 | INFO | GET /tasks/ completed_in=0.053s status_code=200
+2026-02-05 07:02:06,669 | INFO | GET /docs completed_in=0.001s status_code=200
+2026-02-05 07:02:06,940 | INFO | GET /openapi.json completed_in=0.065s status_code=200
+2026-02-05 07:02:12,571 | INFO | GET /tasks/ completed_in=0.001s status_code=401
+2026-02-05 07:02:27,514 | INFO | POST /auth/login completed_in=0.188s status_code=200
+2026-02-05 07:02:31,579 | INFO | GET /tasks/ completed_in=0.020s status_code=200
+2026-02-05 07:04:07,570 | INFO | GET /tasks/ completed_in=0.058s status_code=200
+2026-02-05 07:33:56,674 | INFO | GET /tasks/ completed_in=0.013s status_code=401
+2026-02-05 07:34:16,054 | INFO | GET /tasks/ completed_in=0.022s status_code=401
+2026-02-05 07:34:29,428 | INFO | POST /auth/login completed_in=0.182s status_code=200
+2026-02-05 07:34:34,551 | INFO | GET /tasks/ completed_in=0.050s status_code=200
+2026-02-05 07:34:43,855 | INFO | GET /tasks/ completed_in=0.021s status_code=200
+2026-02-05 07:34:57,816 | INFO | POST /tasks/ completed_in=0.028s status_code=400
+2026-02-05 07:35:06,908 | INFO | POST /tasks/ completed_in=0.019s status_code=400
+2026-02-05 07:54:53,800 | INFO | GET /tasks/ completed_in=0.058s status_code=200
+2026-02-05 07:55:20,543 | INFO | GET /tasks/q/ completed_in=0.055s status_code=404
+2026-02-05 07:55:51,533 | INFO | GET /tasks/c0ef2b5f-331e-4b1b-b954-0a4c57260e7e/ completed_in=0.076s status_code=200
+2026-02-05 08:15:51,542 | INFO | GET /tasks/ completed_in=0.010s status_code=401
+2026-02-05 08:16:53,609 | INFO | GET /tasks/ completed_in=0.003s status_code=401
+2026-02-05 08:19:17,069 | INFO | GET /tasks/ completed_in=0.004s status_code=401
+2026-02-05 08:19:17,075 | INFO | GET /tasks/ completed_in=0.003s status_code=401
+2026-02-05 08:19:19,031 | INFO | GET /tasks/ completed_in=0.001s status_code=401
+2026-02-05 08:19:30,917 | INFO | POST /auth/login completed_in=0.197s status_code=200
+2026-02-05 08:28:16,029 | INFO | POST /tasks/ completed_in=0.015s status_code=401
+2026-02-05 08:28:31,036 | INFO | GET /users/ completed_in=0.100s status_code=200
+2026-02-05 08:29:11,845 | INFO | GET /users/ completed_in=0.072s status_code=200
+2026-02-05 09:08:31,419 | INFO | POST /tasks/ completed_in=0.022s status_code=401
+2026-02-05 09:10:11,726 | INFO | POST /tasks/ completed_in=0.016s status_code=401
+2026-02-05 09:14:17,880 | INFO | POST / completed_in=0.001s status_code=405
+2026-02-05 09:14:28,240 | INFO | GET / completed_in=0.009s status_code=200
+2026-02-05 09:14:45,460 | INFO | GET / completed_in=0.007s status_code=200
+2026-02-05 09:15:06,005 | INFO | GET / completed_in=0.010s status_code=200
+2026-02-05 12:19:06,051 | INFO | GET /users/ completed_in=0.351s status_code=200
+2026-02-05 12:19:13,912 | INFO | GET /tasks/ completed_in=0.073s status_code=401
+2026-02-05 12:19:20,540 | INFO | GET /tasks/ completed_in=0.006s status_code=401
+2026-02-05 12:21:10,706 | INFO | POST /auth/login completed_in=0.235s status_code=200
+2026-02-05 12:21:24,677 | INFO | GET /tasks/ completed_in=0.003s status_code=401
+2026-02-05 12:21:47,107 | INFO | POST /auth/login completed_in=0.175s status_code=200
+2026-02-05 15:04:40,989 | INFO | GET /tasks/ completed_in=0.051s status_code=401
+2026-02-05 15:06:09,962 | INFO | GET /tasks/ completed_in=0.029s status_code=401
+2026-02-05 15:06:11,749 | INFO | GET /tasks/ completed_in=0.001s status_code=401
+2026-02-26 08:03:11,358 | INFO | GET / completed_in=0.011s status_code=200
+2026-02-26 08:03:11,467 | INFO | GET /favicon.ico completed_in=0.001s status_code=404
+2026-02-26 08:03:17,422 | INFO | GET /docs completed_in=0.000s status_code=200
+2026-02-26 08:03:18,207 | INFO | GET /openapi.json completed_in=0.106s status_code=200
